@@ -1,0 +1,5 @@
+{
+  "name": "Copy of HeartBeat AI",
+  "description": "An advanced emotion detection engine that visualizes the emotional pulse of your text using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
